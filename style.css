@@ -1,0 +1,249 @@
+@font-face {
+    font-family: 'Inter-Regular';
+    src: url('./font/Inter/Inter-Regular.otf');
+}
+@font-face {
+    font-family: 'Inter-Medium';
+    src: url('./font/Inter/Inter-Medium.otf');
+}
+
+:root {
+    --cursor: 50%;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #141619;
+}
+
+.menu {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 22px;
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-bottom: 22px;
+
+    box-sizing: border-box;
+}
+
+.menu__links_navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu__links_navigation ul > li {
+    display: inline-block;
+    margin-right: 20px;
+    position: relative;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+
+.menu__LN__submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    -webkit-transition: 0.5s ease-in-out;
+    -moz-transition: 0.5s ease-in-out;
+    -o-transition: 0.5s ease-in-out;
+    transition: 0.5s ease-in-out;
+    background-color: #1B1F26;
+}
+
+.menu__links_navigation .menu__LN__submenu {
+    visibility: hidden;
+    opacity: 0;   
+}
+
+.menu__links_navigation ul li:hover .menu__LN__submenu {
+    visibility: visible;
+    opacity: 1;
+}
+
+.menu__LN__submenu li a:first-child {
+    margin-top: 2px;
+}
+
+.menu__LN__submenu li a:last-child {
+    margin-bottom: 2px;
+}
+
+.menu__LN__submenu li a {
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.menu__links_navigation a {
+    font-family: 'Inter-Regular';
+    font-size: 15px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+}
+
+.menu__link_links a {
+    display: flex;
+
+    align-content: center;
+
+    font-family: 'Inter-Regular';
+    font-size: 15px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding-top: 10px;
+}
+
+.menu__link_links a img {
+    margin-right: 5px;
+}
+
+.menu__link_links a h3 {
+    margin-left: 5px;
+}
+
+.text__balancing {
+    font-family: 'Inter-Medium';
+    font-size: 86px;
+    color: #ffffff;
+
+    margin-top: 28px;
+}
+
+.text__balancing p {
+    text-align: center;
+}
+
+.text__crypto {
+    font-family: 'Inter-Medium';
+    font-size: 86px;
+    color: #ffffff;
+
+    margin-top: 35px;
+}
+
+.text__crypto p {
+    text-align: center;
+}
+
+.text__our_fully {
+    display: flex;
+    justify-content: center;
+
+    font-family: 'Inter-Regular';
+    font-size: 18px;
+    color: #ffffff;
+
+    text-align: center;
+
+    margin-top: 45px;
+}
+
+.text__OF_wrapper {
+    width: 45%;
+}
+
+.text__our_fully h3 {
+    /* display: block; */
+    line-height: 170%;
+}
+
+.div__button_communication {
+    display: flex;
+    justify-content: center;
+}
+
+.div__button_communication button {
+    margin-top: 50px;
+
+    padding-top: 18px;
+    padding-left: 27px;
+    padding-right: 27px;
+    padding-bottom: 18px;
+
+    border-radius: 2px;
+    border: none;
+
+    font-family: 'Inter-Medium';
+    font-size: 19px;
+    color: #ffffff;
+
+    background-image: linear-gradient(to bottom right,#665DCD 0%, #5FA4E6 var(--cursor), #D2AB67 100%);
+}
+
+.div__button_communication button:hover {  
+    background-image: linear-gradient(to bottom right,#665DCD 0%, #5FA4E6 var(--cursor), #D2AB67 100%);
+}
+
+.div__AU___gravity_team {
+    display: flex;
+    flex-direction: column;
+}
+
+.div__AU__GT__heading {
+    font-family: 'Inter-Medium';
+    font-size: 56px;
+    color: #ffffff;
+
+    text-align: center;
+}
+
+.div__AU__GT__subtitle {
+    display: flex;
+    justify-content: center;
+}
+
+.div__AU__GT__S__wrapper {
+    width: 45%;
+}
+
+.div__AU__GT__S__wrapper h3 {
+    font-family: 'Inter-Regular';
+    font-size: 18px;
+    color: #ffffff;
+
+    text-align: center;
+}
+
+.div__AU__GT__achievement_table {
+
+    /* align-content: center; */
+
+    width: 100%;
+}
+
+.div__AU__GT__AT__top_side {
+    width: 100%;
+    display: flex;
+
+    justify-content: space-between;
+}
+
+.div__AU__GT__AT__lower_side {
+    width: 100%;
+    display: flex;
+
+    justify-content: space-between;
+}
+
+.div__AU__GT__AT__cells {
+    width: 262px;
+}
